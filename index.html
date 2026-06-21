@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Flow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-background">
+        <div class="flash"></div>
+    </div>
+    <div class="app-shell">
+        <div class="brand-bar">
+            <img class="brand-logo" src="https://img.icons8.com/ios-filled/50/ffffff/clouds.png" alt="Weather logo">
+            <div class="brand-text">
+                <span class="brand-name">Weather Flow</span>
+                <span class="brand-subtitle">Live weather dashboard</span>
+            </div>
+        </div>
+        <header class="hero">
+            <div class="hero-copy">
+                <span class="eyebrow">Weather Flow</span>
+                <h1>Discover weather with motion and style.</h1>
+                <p>Search any city and get instantly updated weather with animated cards, soft glass UI, and responsive effects.</p>
+            </div>
+            <div class="hero-graphic">
+                <img class="hero-image" loading="lazy" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Stormy sky with lightning">
+                <div class="cloud cloud-1"></div>
+                <div class="cloud cloud-2"></div>
+                <div class="sun"></div>
+            </div>
+        </header>
+
+        <main class="weather-panel">
+            <section class="search-panel">
+                <form id="search-form">
+                    <label for="city">City name</label>
+                    <div class="search-row">
+                        <input id="city" name="city" type="text" placeholder="Type a city, e.g. New York" autocomplete="off">
+                        <button type="submit">Search</button>
+                    </div>
+                    <p id="error" class="error-message" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <section id="weather-card" class="weather-card hidden">
+                <div class="card-top">
+                    <div>
+                        <p class="location" id="location"></p>
+                        <p class="condition" id="condition"></p>
+                    </div>
+                    <div id="weather-icon" class="weather-icon">☀️</div>
+                </div>
+                <img class="weather-illustration" src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=900&q=80" alt="Weather illustration">
+
+                <div class="card-body">
+                    <div class="metric">
+                        <span>Temperature</span>
+                        <strong id="temp"></strong>
+                    </div>
+                    <div class="metric">
+                        <span>Humidity</span>
+                        <strong id="humidity"></strong>
+                    </div>
+                    <div class="metric">
+                        <span>Wind Speed</span>
+                        <strong id="wind"></strong>
+                    </div>
+                    <div class="metric">
+                        <span>Updated</span>
+                        <strong id="updated"></strong>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <span>Data powered by Open-Meteo</span>
+                </div>
+            </section>
+        </main>
+        <div class="page-credit">
+            <p class="made-by">Project made by <span class="name-highlight">Harsh</span></p>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
